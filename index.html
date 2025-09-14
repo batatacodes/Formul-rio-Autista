@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrevista - Formulário</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #e0f7fa, #bbdefb);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: linear-gradient(135deg, #0074B7, #003B73);
+            color: white;
+            position: relative;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .puzzle-icon {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        .puzzle-piece {
+            width: 40px;
+            height: 40px;
+            margin: 0 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            border-radius: 8px;
+        }
+
+        .blue { background-color: #0074B7; }
+        .red { background-color: #D64161; }
+        .yellow { background-color: #FFC107; }
+        .purple { background-color: #6A0DAD; }
+
+        .iframe-container {
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            margin: 20px;
+            box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        iframe {
+            width: 100%;
+            height: 1535px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .thanks {
+            text-align: center;
+            padding: 30px 20px;
+            background: linear-gradient(135deg, #6A0DAD, #0074B7);
+            color: white;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: #FFC107;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        }
+
+        .heart {
+            color: #D64161;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        .message {
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #0074B7;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .iframe-container {
+                margin: 10px;
+                padding: 10px;
+            }
+            
+            iframe {
+                height: 1200px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            iframe {
+                height: 1000px;
+            }
+            
+            .puzzle-piece {
+                width: 30px;
+                height: 30px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Entrevista</h1>
+            <div class="puzzle-icon">
+                <div class="puzzle-piece blue"><i class="fas fa-puzzle-piece"></i></div>
+                <div class="puzzle-piece red"><i class="fas fa-puzzle-piece"></i></div>
+                <div class="puzzle-piece yellow"><i class="fas fa-puzzle-piece"></i></div>
+                <div class="puzzle-piece purple"><i class="fas fa-puzzle-piece"></i></div>
+            </div>
+        </header>
+        
+        <div class="iframe-container">
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSffy_8Bg6DvyK8_yiGyZrvEMOOnHjhnBRvwBfTSBRxI3FOzBA/viewform?embedded=true" frameborder="0" marginheight="0" marginwidth="0">Carregando…</iframe>
+        </div>
+        
+        <div class="thanks">
+            <h2>Obrigado pela entrevista <i class="fas fa-heart heart"></i></h2>
+            <div class="message">
+                <p>Sua participação é muito importante para nós. Juntos, podemos construir um mundo mais inclusivo e compreensivo para todos.</p>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2023 - Formulário de Entrevista | Apoio à Conscientização do Autismo</p>
+    </footer>
+</body>
+</html>
